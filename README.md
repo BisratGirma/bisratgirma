@@ -4,7 +4,7 @@ Here is where I create things, learn stuff, and collaborate with my ⭐🧑👩�
 
 - 🔭 I'm a senior software engineer.
 -    I've got experience working in a startup ecosystem.
-- 📫 How to reach me: bisratgirma36 at gmail.com [Bisrat (LinkedIn)](https://www.linkedin.com/in/bisrat-girma/)
+- 📫 How to reach me: bisratx @ gmail.com [Bisrat (LinkedIn)](https://www.linkedin.com/in/bisrat-girma/)
 
 <!--  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bisratgirma&theme=radical) -->
 
